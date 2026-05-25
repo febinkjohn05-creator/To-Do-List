@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35)),
+        url('https://images.unsplash.com/photo-1621610087641-f3e6fbe7a3d5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+.overlay {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+.container {
+    width: 80%;
+    max-width: 750px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 45px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* HEADER */
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-size: 55px;
+    color: #2e9e57;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-size: 52px;
+    color: #1d2a35;
+    font-weight: 700;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 22px;
+    color: #6c757d;
+    font-weight: 400;
+}
+
+/* FORM */
+
+.form-section {
+    margin-top: 35px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-box i {
+    position: absolute;
+    top: 22px;
+    left: 18px;
+
+    color: #2e9e57;
+    font-size: 18px;
+}
+
+input,
+textarea {
+    width: 100%;
+
+    border: 1px solid #dcdcdc;
+
+    border-radius: 14px;
+
+    padding: 18px 18px 18px 50px;
+
+    font-size: 16px;
+
+    font-family: 'Poppins', sans-serif;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #2e9e57;
+    box-shadow: 0 0 10px rgba(46, 158, 87, 0.2);
+}
+
+.add-btn {
+    background: #2e9e57;
+    color: white;
+
+    border: none;
+
+    padding: 14px 28px;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #257d46;
+    transform: translateY(-2px);
+}
+
+/* TASK CARD */
+
+.task {
+    background: #ffffff;
+
+    margin-top: 25px;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    border-left: 6px solid #2e9e57;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.task:hover {
+    transform: translateY(-3px);
+}
+
+.task h3 {
+    font-size: 28px;
+    color: #1d2a35;
+    margin-bottom: 10px;
+}
+
+.task p {
+    color: #555;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+/* BUTTONS */
+
+.task button {
+    border: none;
+
+    padding: 12px 18px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    margin-right: 10px;
+
+    transition: 0.3s;
+}
+
+.task button:first-of-type {
+    background: #e8f5ec;
+    color: #2e9e57;
+}
+
+.task button:first-of-type:hover {
+    background: #2e9e57;
+    color: white;
+}
+
+.task button:last-of-type {
+    background: #ffeaea;
+    color: #dc3545;
+}
+
+.task button:last-of-type:hover {
+    background: #dc3545;
+    color: white;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* FOOTER */
+
+.footer-text {
+    margin-top: 40px;
+
+    text-align: center;
+
+    color: #555;
+
+    font-size: 16px;
+}
+
+.footer-text i {
+    color: #2e9e57;
+    margin-right: 8px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .container {
+        padding: 30px 20px;
+    }
+
+    .header h1 {
+        font-size: 38px;
+    }
+
+    .header p {
+        font-size: 18px;
+    }
+
+    .task h3 {
+        font-size: 22px;
+    }
+}

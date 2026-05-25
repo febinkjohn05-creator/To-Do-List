@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="overlay">
+
+        <div class="container">
+
+            <!-- Header -->
+            <div class="header">
+
+                <div class="logo">
+                    <i class="fa-solid fa-list-check"></i>
+                </div>
+
+                <h1>My To-Do List</h1>
+
+            </div>
+
+            <!-- Form -->
+            <div class="form-section">
+
+                <div class="input-box">
+                    <i class="fa-regular fa-pen-to-square"></i>
+
+                    <input type="text" id="taskName"
+                        placeholder="What needs to be done?">
+                </div>
+
+                <div class="input-box">
+                    <i class="fa-regular fa-note-sticky"></i>
+
+                    <textarea id="taskDescription"
+                        placeholder="Add a description (optional)..."></textarea>
+                </div>
+
+                <button class="add-btn" onclick="addTask()">
+                    <i class="fa-solid fa-plus"></i>
+                    Add Task
+                </button>
+
+            </div>
+
+            <!-- Task List -->
+            <div id="taskList"></div>
+
+            <!-- Footer -->
+            <div class="footer-text">
+                <i class="fa-solid fa-leaf"></i>
+                Small steps every day lead to big achievements.
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
